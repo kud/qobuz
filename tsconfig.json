@@ -6,7 +6,6 @@
     "lib": ["ES2023"],
     "types": ["node"],
     "strict": true,
-    "ignoreDeprecations": "6.0",
     "noUncheckedIndexedAccess": true,
     "verbatimModuleSyntax": true,
     "declaration": true,
